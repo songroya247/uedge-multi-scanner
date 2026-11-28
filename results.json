@@ -1,5 +1,14 @@
 [
   {
+    "pair": "BTC/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Hammer",
+    "asset": "crypto",
+    "price": 59428.91016,
+    "time": "2026-11-28T19:01:30.211329+00:00"
+  },
+  {
     "pair": "XRP/USD",
     "direction": "buy",
     "strategy": "candlestick",
@@ -421,13 +430,5 @@
     "asset": "forex",
     "price": 159.049,
     "time": "2026-11-25T16:28:51.877663+00:00"
-  },
-  {
-    "pair": "NZD/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 0.54687,
-    "time": "2026-11-25T05:32:44.859485+00:00"
   }
 ]
