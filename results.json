@@ -1,5 +1,70 @@
 [
   {
+    "pair": "BTC/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 52231.53125,
+    "time": "2026-12-04T13:50:17.322316+00:00"
+  },
+  {
+    "pair": "NZD/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "forex",
+    "price": 0.53908,
+    "time": "2026-12-04T13:50:15.726594+00:00"
+  },
+  {
+    "pair": "NZD/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 0.53908,
+    "time": "2026-12-04T13:50:15.230903+00:00"
+  },
+  {
+    "pair": "USD/CAD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 1.41941,
+    "time": "2026-12-04T13:50:14.760167+00:00"
+  },
+  {
+    "pair": "USD/CHF",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 0.85092,
+    "time": "2026-12-04T13:50:14.169928+00:00"
+  },
+  {
+    "pair": "USD/JPY",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 160.59,
+    "time": "2026-12-04T13:50:13.701079+00:00"
+  },
+  {
+    "pair": "GBP/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 1.29933,
+    "time": "2026-12-04T13:50:13.222444+00:00"
+  },
+  {
+    "pair": "EUR/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 1.08436,
+    "time": "2026-12-04T13:50:12.694716+00:00"
+  },
+  {
     "pair": "FTSE 100",
     "direction": "buy",
     "strategy": "candlestick",
@@ -350,75 +415,5 @@
     "asset": "forex",
     "price": 1.08802,
     "time": "2026-11-30T15:54:54.761059+00:00"
-  },
-  {
-    "pair": "BTC/USD",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Bearish engulfing",
-    "asset": "crypto",
-    "price": 60228.87891,
-    "time": "2026-11-30T04:22:03.598861+00:00"
-  },
-  {
-    "pair": "GBP/JPY",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Bearish engulfing",
-    "asset": "forex",
-    "price": 208.608,
-    "time": "2026-11-30T04:22:02.514106+00:00"
-  },
-  {
-    "pair": "GBP/JPY",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 208.608,
-    "time": "2026-11-30T04:22:02.221751+00:00"
-  },
-  {
-    "pair": "NZD/USD",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Bearish engulfing",
-    "asset": "forex",
-    "price": 0.54567,
-    "time": "2026-11-30T04:22:01.523885+00:00"
-  },
-  {
-    "pair": "AUD/USD",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Shooting star",
-    "asset": "forex",
-    "price": 0.66472,
-    "time": "2026-11-30T04:22:00.960595+00:00"
-  },
-  {
-    "pair": "USD/JPY",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Bearish engulfing",
-    "asset": "forex",
-    "price": 159.451,
-    "time": "2026-11-30T04:22:00.363862+00:00"
-  },
-  {
-    "pair": "USD/JPY",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 159.451,
-    "time": "2026-11-30T04:21:59.964164+00:00"
-  },
-  {
-    "pair": "EUR/USD",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Hammer",
-    "asset": "forex",
-    "price": 1.09218,
-    "time": "2026-11-30T04:21:59.332472+00:00"
   }
 ]
