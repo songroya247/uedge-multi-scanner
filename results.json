@@ -1,5 +1,32 @@
 [
   {
+    "pair": "SOL/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 59.44,
+    "time": "2026-12-06T09:56:01.462128+00:00"
+  },
+  {
+    "pair": "ETH/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 1404.94995,
+    "time": "2026-12-06T09:56:01.006686+00:00"
+  },
+  {
+    "pair": "BTC/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 44575.80078,
+    "time": "2026-12-06T09:56:00.488084+00:00"
+  },
+  {
     "pair": "BNB/USD",
     "direction": "sell",
     "strategy": "regression",
@@ -389,30 +416,5 @@
     "asset": "forex",
     "price": 1.4262,
     "time": "2026-12-01T06:19:04.720802+00:00"
-  },
-  {
-    "pair": "USD/CAD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 1.4262,
-    "time": "2026-12-01T06:19:04.208103+00:00"
-  },
-  {
-    "pair": "AUD/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 0.66366,
-    "time": "2026-12-01T06:19:03.541601+00:00"
-  },
-  {
-    "pair": "USD/CHF",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Bearish engulfing",
-    "asset": "forex",
-    "price": 0.84101,
-    "time": "2026-12-01T06:19:02.897001+00:00"
   }
 ]
