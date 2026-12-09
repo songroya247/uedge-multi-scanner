@@ -1,6 +1,31 @@
 [
   {
     "pair": "Nasdaq",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Shooting star",
+    "asset": "index",
+    "price": 24019.48828,
+    "time": "2026-12-09T04:27:02.923812+00:00"
+  },
+  {
+    "pair": "NZD/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 0.54348,
+    "time": "2026-12-09T04:27:01.575010+00:00"
+  },
+  {
+    "pair": "USD/CHF",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 0.85537,
+    "time": "2026-12-09T04:27:00.557083+00:00"
+  },
+  {
+    "pair": "Nasdaq",
     "direction": "buy",
     "strategy": "candlestick",
     "pattern": "Hammer",
@@ -393,30 +418,5 @@
     "asset": "crypto",
     "price": 52231.53125,
     "time": "2026-12-04T13:50:17.322316+00:00"
-  },
-  {
-    "pair": "NZD/USD",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Bullish engulfing",
-    "asset": "forex",
-    "price": 0.53908,
-    "time": "2026-12-04T13:50:15.726594+00:00"
-  },
-  {
-    "pair": "NZD/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 0.53908,
-    "time": "2026-12-04T13:50:15.230903+00:00"
-  },
-  {
-    "pair": "USD/CAD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 1.41941,
-    "time": "2026-12-04T13:50:14.760167+00:00"
   }
 ]
