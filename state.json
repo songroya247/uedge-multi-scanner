@@ -1,6 +1,6 @@
 {
   "SOL-USD:candlestick": "2026-12-11T00:00:00+00:00",
-  "XRP-USD:candlestick": "2026-12-11T00:00:00+00:00",
+  "XRP-USD:candlestick": "2026-12-11T15:00:00+00:00",
   "EURUSD=X:regression": "2026-12-10T07:00:00+00:00",
   "USDJPY=X:regression": "2026-12-07T08:00:00+00:00",
   "USDCHF=X:regression": "2026-12-09T04:00:00+00:00",
@@ -14,7 +14,7 @@
   "EURJPY=X:regression": "2026-12-10T07:00:00+00:00",
   "GBPJPY=X:regression": "2026-12-09T18:00:00+00:00",
   "^GDAXI:regression": "2026-12-10T17:00:00+01:00",
-  "EURUSD=X:candlestick": "2026-12-04T03:00:00+00:00",
+  "EURUSD=X:candlestick": "2026-12-11T15:00:00+00:00",
   "EURGBP=X:candlestick": "2026-12-11T00:00:00+00:00",
   "^DJI:regression": "2026-12-10T15:30:00-05:00",
   "^IXIC:regression": "2026-12-09T15:30:00-05:00",
@@ -25,11 +25,11 @@
   "^IXIC:candlestick": "2026-12-09T15:30:00-05:00",
   "^GDAXI:candlestick": "2026-11-27T11:00:00+01:00",
   "GBPJPY=X:candlestick": "2026-12-10T07:00:00+00:00",
-  "BTC-USD:regression": "2026-12-10T07:00:00+00:00",
-  "BTC-USD:candlestick": "2026-12-09T18:00:00+00:00",
+  "BTC-USD:regression": "2026-12-11T15:00:00+00:00",
+  "BTC-USD:candlestick": "2026-12-11T15:00:00+00:00",
   "ETH-USD:regression": "2026-12-09T18:00:00+00:00",
-  "ETH-USD:candlestick": "2026-12-06T09:00:00+00:00",
-  "BNB-USD:regression": "2026-12-06T01:00:00+00:00",
+  "ETH-USD:candlestick": "2026-12-11T15:00:00+00:00",
+  "BNB-USD:regression": "2026-12-11T15:00:00+00:00",
   "USDCAD=X:regression": "2026-12-09T18:00:00+00:00",
   "^GSPC:regression": "2026-12-09T15:30:00-05:00",
   "^DJI:candlestick": "2026-12-09T15:30:00-05:00",
@@ -38,5 +38,5 @@
   "GBPUSD=X:candlestick": "2026-12-04T03:00:00+00:00",
   "USDCAD=X:candlestick": "2026-12-08T19:00:00+00:00",
   "NZDUSD=X:candlestick": "2026-12-08T07:00:00+00:00",
-  "^FTSE:candlestick": "2026-12-03T16:00:00+00:00"
+  "^FTSE:candlestick": "2026-12-11T15:00:00+00:00"
 }
