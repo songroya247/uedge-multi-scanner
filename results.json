@@ -1,5 +1,23 @@
 [
   {
+    "pair": "Dow Jones",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Shooting star",
+    "asset": "index",
+    "price": 48994.67969,
+    "time": "2026-12-12T08:00:08.961225+00:00"
+  },
+  {
+    "pair": "S&P 500",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Shooting star",
+    "asset": "index",
+    "price": 7065.27002,
+    "time": "2026-12-12T08:00:08.356098+00:00"
+  },
+  {
     "pair": "XRP/USD",
     "direction": "buy",
     "strategy": "candlestick",
@@ -407,21 +425,5 @@
     "asset": "forex",
     "price": 0.54057,
     "time": "2026-12-08T07:47:36.088457+00:00"
-  },
-  {
-    "pair": "SOL/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 59.24,
-    "time": "2026-12-07T22:18:20.603651+00:00"
-  },
-  {
-    "pair": "DAX",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "index",
-    "price": 25789.83984,
-    "time": "2026-12-07T22:18:19.797140+00:00"
   }
 ]
