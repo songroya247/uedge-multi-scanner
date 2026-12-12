@@ -1,5 +1,29 @@
 [
   {
+    "pair": "BNB/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 449.01001,
+    "time": "2026-12-12T23:51:09.975622+00:00"
+  },
+  {
+    "pair": "SOL/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 57.05,
+    "time": "2026-12-12T23:51:09.485121+00:00"
+  },
+  {
+    "pair": "BTC/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 47580.94141,
+    "time": "2026-12-12T23:51:08.787853+00:00"
+  },
+  {
     "pair": "Dow Jones",
     "direction": "sell",
     "strategy": "candlestick",
@@ -400,30 +424,5 @@
     "asset": "forex",
     "price": 1.42483,
     "time": "2026-12-08T19:53:59.286766+00:00"
-  },
-  {
-    "pair": "USD/CAD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 1.42483,
-    "time": "2026-12-08T19:53:58.787182+00:00"
-  },
-  {
-    "pair": "GBP/JPY",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 208.51199,
-    "time": "2026-12-08T07:47:37.086014+00:00"
-  },
-  {
-    "pair": "NZD/USD",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Bearish engulfing",
-    "asset": "forex",
-    "price": 0.54057,
-    "time": "2026-12-08T07:47:36.088457+00:00"
   }
 ]
