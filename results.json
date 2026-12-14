@@ -1,5 +1,21 @@
 [
   {
+    "pair": "ETH/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 1466.22998,
+    "time": "2026-12-14T02:16:46.634681+00:00"
+  },
+  {
+    "pair": "BTC/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 47360.85938,
+    "time": "2026-12-14T02:16:45.934995+00:00"
+  },
+  {
     "pair": "XRP/USD",
     "direction": "buy",
     "strategy": "regression",
@@ -403,23 +419,5 @@
     "asset": "forex",
     "price": 0.85537,
     "time": "2026-12-09T04:27:00.557083+00:00"
-  },
-  {
-    "pair": "Nasdaq",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Hammer",
-    "asset": "index",
-    "price": 24018.65039,
-    "time": "2026-12-08T19:54:04.110443+00:00"
-  },
-  {
-    "pair": "S&P 500",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Hammer",
-    "asset": "index",
-    "price": 7255.62012,
-    "time": "2026-12-08T19:54:02.414609+00:00"
   }
 ]
