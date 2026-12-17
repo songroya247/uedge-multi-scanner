@@ -1,6 +1,112 @@
 [
   {
     "pair": "XRP/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 0.7615,
+    "time": "2026-12-17T10:44:16.710047+00:00"
+  },
+  {
+    "pair": "XRP/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 0.7615,
+    "time": "2026-12-17T10:44:16.178906+00:00"
+  },
+  {
+    "pair": "BNB/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 434.45999,
+    "time": "2026-12-17T10:44:15.501031+00:00"
+  },
+  {
+    "pair": "SOL/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 56.85,
+    "time": "2026-12-17T10:44:14.886844+00:00"
+  },
+  {
+    "pair": "ETH/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 1420.03003,
+    "time": "2026-12-17T10:44:14.208924+00:00"
+  },
+  {
+    "pair": "EUR/JPY",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 173.39999,
+    "time": "2026-12-17T10:44:12.804059+00:00"
+  },
+  {
+    "pair": "NZD/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 0.53279,
+    "time": "2026-12-17T10:44:12.062117+00:00"
+  },
+  {
+    "pair": "USD/CAD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 1.44479,
+    "time": "2026-12-17T10:44:11.433193+00:00"
+  },
+  {
+    "pair": "AUD/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 0.64243,
+    "time": "2026-12-17T10:44:10.699718+00:00"
+  },
+  {
+    "pair": "USD/CHF",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 0.86827,
+    "time": "2026-12-17T10:44:10.064936+00:00"
+  },
+  {
+    "pair": "USD/JPY",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 161.89799,
+    "time": "2026-12-17T10:44:09.382212+00:00"
+  },
+  {
+    "pair": "GBP/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 1.27933,
+    "time": "2026-12-17T10:44:08.716255+00:00"
+  },
+  {
+    "pair": "EUR/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 1.07147,
+    "time": "2026-12-17T10:44:07.944735+00:00"
+  },
+  {
+    "pair": "XRP/USD",
     "direction": "sell",
     "strategy": "regression",
     "asset": "crypto",
@@ -305,109 +411,5 @@
     "asset": "forex",
     "price": 1.44457,
     "time": "2026-12-16T06:51:31.034306+00:00"
-  },
-  {
-    "pair": "USD/CAD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 1.44457,
-    "time": "2026-12-16T06:51:30.515779+00:00"
-  },
-  {
-    "pair": "AUD/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 0.64144,
-    "time": "2026-12-16T06:51:29.896224+00:00"
-  },
-  {
-    "pair": "USD/CHF",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 0.8703,
-    "time": "2026-12-16T06:51:29.255144+00:00"
-  },
-  {
-    "pair": "USD/JPY",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 162.06,
-    "time": "2026-12-16T06:51:28.612686+00:00"
-  },
-  {
-    "pair": "GBP/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 1.28112,
-    "time": "2026-12-16T06:51:27.649719+00:00"
-  },
-  {
-    "pair": "EUR/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 1.07388,
-    "time": "2026-12-16T06:51:26.804322+00:00"
-  },
-  {
-    "pair": "XRP/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 0.7549,
-    "time": "2026-12-15T13:35:08.359788+00:00"
-  },
-  {
-    "pair": "BNB/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 435.85001,
-    "time": "2026-12-15T13:35:07.580093+00:00"
-  },
-  {
-    "pair": "SOL/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 56.28,
-    "time": "2026-12-15T13:35:06.902907+00:00"
-  },
-  {
-    "pair": "ETH/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 1397.08997,
-    "time": "2026-12-15T13:35:06.166942+00:00"
-  },
-  {
-    "pair": "BTC/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 45726.73047,
-    "time": "2026-12-15T13:35:05.459361+00:00"
-  },
-  {
-    "pair": "EUR/JPY",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 173.974,
-    "time": "2026-12-15T13:35:03.320205+00:00"
-  },
-  {
-    "pair": "NZD/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 0.53542,
-    "time": "2026-12-15T13:35:02.368570+00:00"
   }
 ]
