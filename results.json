@@ -1,5 +1,30 @@
 [
   {
+    "pair": "GBP/JPY",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "forex",
+    "price": 206.711,
+    "time": "2026-12-18T21:15:25.550899+00:00"
+  },
+  {
+    "pair": "AUD/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 0.64654,
+    "time": "2026-12-18T21:15:24.421901+00:00"
+  },
+  {
+    "pair": "EUR/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 1.06724,
+    "time": "2026-12-18T21:15:23.448704+00:00"
+  },
+  {
     "pair": "SOL/USD",
     "direction": "sell",
     "strategy": "candlestick",
@@ -390,29 +415,5 @@
     "asset": "index",
     "price": 10589.24023,
     "time": "2026-12-17T17:00:23.347249+00:00"
-  },
-  {
-    "pair": "Nasdaq",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "index",
-    "price": 24288.63477,
-    "time": "2026-12-17T17:00:21.415791+00:00"
-  },
-  {
-    "pair": "Dow Jones",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "index",
-    "price": 48829.10156,
-    "time": "2026-12-17T17:00:20.701903+00:00"
-  },
-  {
-    "pair": "S&P 500",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "index",
-    "price": 7165.93994,
-    "time": "2026-12-17T17:00:19.837115+00:00"
   }
 ]
