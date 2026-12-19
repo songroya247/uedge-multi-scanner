@@ -1,6 +1,48 @@
 [
   {
     "pair": "XRP/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 0.7931,
+    "time": "2026-12-19T05:50:18.698628+00:00"
+  },
+  {
+    "pair": "XRP/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 0.7931,
+    "time": "2026-12-19T05:50:18.391547+00:00"
+  },
+  {
+    "pair": "SOL/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 60.21,
+    "time": "2026-12-19T05:50:17.781031+00:00"
+  },
+  {
+    "pair": "BTC/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 47069.83984,
+    "time": "2026-12-19T05:50:17.186770+00:00"
+  },
+  {
+    "pair": "BTC/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 47069.83984,
+    "time": "2026-12-19T05:50:16.790641+00:00"
+  },
+  {
+    "pair": "XRP/USD",
     "direction": "sell",
     "strategy": "regression",
     "asset": "crypto",
@@ -373,47 +415,5 @@
     "asset": "index",
     "price": 7198.04004,
     "time": "2026-12-18T00:17:32.660160+00:00"
-  },
-  {
-    "pair": "GBP/USD",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Bearish engulfing",
-    "asset": "forex",
-    "price": 1.27848,
-    "time": "2026-12-18T00:17:30.085989+00:00"
-  },
-  {
-    "pair": "EUR/USD",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Bearish engulfing",
-    "asset": "forex",
-    "price": 1.07285,
-    "time": "2026-12-18T00:17:29.291726+00:00"
-  },
-  {
-    "pair": "XRP/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 0.7884,
-    "time": "2026-12-17T20:59:42.591513+00:00"
-  },
-  {
-    "pair": "Nasdaq",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "index",
-    "price": 24366.51758,
-    "time": "2026-12-17T20:59:41.193743+00:00"
-  },
-  {
-    "pair": "Dow Jones",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "index",
-    "price": 48896.10938,
-    "time": "2026-12-17T20:59:40.741566+00:00"
   }
 ]
