@@ -1,5 +1,45 @@
 [
   {
+    "pair": "XRP/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 0.7917,
+    "time": "2026-12-19T19:30:44.506709+00:00"
+  },
+  {
+    "pair": "BNB/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 453.01001,
+    "time": "2026-12-19T19:30:43.878775+00:00"
+  },
+  {
+    "pair": "SOL/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 59.93,
+    "time": "2026-12-19T19:30:43.019897+00:00"
+  },
+  {
+    "pair": "ETH/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 1548.80005,
+    "time": "2026-12-19T19:30:42.344775+00:00"
+  },
+  {
+    "pair": "BTC/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 47013.57031,
+    "time": "2026-12-19T19:30:41.597971+00:00"
+  },
+  {
     "pair": "BNB/USD",
     "direction": "sell",
     "strategy": "candlestick",
@@ -375,46 +415,5 @@
     "asset": "crypto",
     "price": 55.65,
     "time": "2026-12-18T05:41:58.546783+00:00"
-  },
-  {
-    "pair": "ETH/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 1431.56995,
-    "time": "2026-12-18T05:41:58.113214+00:00"
-  },
-  {
-    "pair": "BTC/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 44801.03906,
-    "time": "2026-12-18T05:41:57.690265+00:00"
-  },
-  {
-    "pair": "EUR/JPY",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 172.73199,
-    "time": "2026-12-18T05:41:56.373742+00:00"
-  },
-  {
-    "pair": "USD/JPY",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 160.877,
-    "time": "2026-12-18T05:41:55.266968+00:00"
-  },
-  {
-    "pair": "GBP/USD",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Bullish engulfing",
-    "asset": "forex",
-    "price": 1.28016,
-    "time": "2026-12-18T05:41:54.781966+00:00"
   }
 ]
