@@ -28,7 +28,7 @@
   "BTC-USD:regression": "2026-12-19T05:00:00+00:00",
   "BTC-USD:candlestick": "2026-12-19T05:00:00+00:00",
   "ETH-USD:regression": "2026-12-19T00:00:00+00:00",
-  "ETH-USD:candlestick": "2026-12-19T00:00:00+00:00",
+  "ETH-USD:candlestick": "2026-12-19T11:00:00+00:00",
   "BNB-USD:regression": "2026-12-19T00:00:00+00:00",
   "USDCAD=X:regression": "2026-12-18T11:00:00+00:00",
   "^GSPC:regression": "2026-12-18T11:30:00-05:00",

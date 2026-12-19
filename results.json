@@ -1,5 +1,14 @@
 [
   {
+    "pair": "ETH/USD",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Bearish engulfing",
+    "asset": "crypto",
+    "price": 1566.01001,
+    "time": "2026-12-19T11:14:38.541777+00:00"
+  },
+  {
     "pair": "XRP/USD",
     "direction": "buy",
     "strategy": "candlestick",
@@ -406,14 +415,5 @@
     "asset": "index",
     "price": 48982.01953,
     "time": "2026-12-18T00:17:33.191323+00:00"
-  },
-  {
-    "pair": "S&P 500",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Hammer",
-    "asset": "index",
-    "price": 7198.04004,
-    "time": "2026-12-18T00:17:32.660160+00:00"
   }
 ]
