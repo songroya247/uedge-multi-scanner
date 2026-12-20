@@ -1,5 +1,14 @@
 [
   {
+    "pair": "BNB/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Hammer",
+    "asset": "crypto",
+    "price": 451.45999,
+    "time": "2026-12-20T18:04:47.487166+00:00"
+  },
+  {
     "pair": "XRP/USD",
     "direction": "sell",
     "strategy": "regression",
@@ -406,14 +415,5 @@
     "asset": "forex",
     "price": 0.53639,
     "time": "2026-12-18T17:07:22.907977+00:00"
-  },
-  {
-    "pair": "AUD/USD",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Shooting star",
-    "asset": "forex",
-    "price": 0.64763,
-    "time": "2026-12-18T17:07:22.058039+00:00"
   }
 ]
