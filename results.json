@@ -1,5 +1,13 @@
 [
   {
+    "pair": "SOL/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 58.91,
+    "time": "2026-12-21T00:51:11.952206+00:00"
+  },
+  {
     "pair": "BNB/USD",
     "direction": "buy",
     "strategy": "candlestick",
@@ -406,14 +414,5 @@
     "asset": "index",
     "price": 7311.12012,
     "time": "2026-12-18T17:07:23.882141+00:00"
-  },
-  {
-    "pair": "NZD/USD",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Hammer",
-    "asset": "forex",
-    "price": 0.53639,
-    "time": "2026-12-18T17:07:22.907977+00:00"
   }
 ]

@@ -19,7 +19,7 @@
   "^DJI:regression": "2026-12-18T11:30:00-05:00",
   "^IXIC:regression": "2026-12-18T11:30:00-05:00",
   "^FTSE:regression": "2026-12-18T16:00:00+00:00",
-  "SOL-USD:regression": "2026-12-20T13:00:00+00:00",
+  "SOL-USD:regression": "2026-12-21T00:00:00+00:00",
   "XRP-USD:regression": "2026-12-20T13:00:00+00:00",
   "USDCHF=X:candlestick": "2026-12-18T21:00:00+00:00",
   "^IXIC:candlestick": "2026-12-17T15:30:00-05:00",
