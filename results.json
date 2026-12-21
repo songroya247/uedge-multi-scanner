@@ -1,5 +1,32 @@
 [
   {
+    "pair": "BNB/USD",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Shooting star",
+    "asset": "crypto",
+    "price": 439.76999,
+    "time": "2026-12-21T16:27:56.353818+00:00"
+  },
+  {
+    "pair": "S&P 500",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Shooting star",
+    "asset": "index",
+    "price": 7337.14014,
+    "time": "2026-12-21T16:27:54.802199+00:00"
+  },
+  {
+    "pair": "AUD/USD",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Bearish engulfing",
+    "asset": "forex",
+    "price": 0.6488,
+    "time": "2026-12-21T16:27:53.419051+00:00"
+  },
+  {
     "pair": "SOL/USD",
     "direction": "buy",
     "strategy": "regression",
@@ -390,29 +417,5 @@
     "asset": "index",
     "price": 10707.21973,
     "time": "2026-12-18T17:07:25.413106+00:00"
-  },
-  {
-    "pair": "Nasdaq",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "index",
-    "price": 24797.39453,
-    "time": "2026-12-18T17:07:24.941063+00:00"
-  },
-  {
-    "pair": "Dow Jones",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "index",
-    "price": 49816.60938,
-    "time": "2026-12-18T17:07:24.382451+00:00"
-  },
-  {
-    "pair": "S&P 500",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "index",
-    "price": 7311.12012,
-    "time": "2026-12-18T17:07:23.882141+00:00"
   }
 ]
