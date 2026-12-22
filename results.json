@@ -1,5 +1,97 @@
 [
   {
+    "pair": "XRP/USD",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Bearish engulfing",
+    "asset": "crypto",
+    "price": 0.7824,
+    "time": "2026-12-22T23:24:33.240193+00:00"
+  },
+  {
+    "pair": "XRP/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 0.7824,
+    "time": "2026-12-22T23:24:32.848741+00:00"
+  },
+  {
+    "pair": "BNB/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 461.73001,
+    "time": "2026-12-22T23:24:32.200446+00:00"
+  },
+  {
+    "pair": "SOL/USD",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Bearish engulfing",
+    "asset": "crypto",
+    "price": 60.99,
+    "time": "2026-12-22T23:24:31.541837+00:00"
+  },
+  {
+    "pair": "SOL/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 60.99,
+    "time": "2026-12-22T23:24:31.052874+00:00"
+  },
+  {
+    "pair": "ETH/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 1556.81995,
+    "time": "2026-12-22T23:24:30.383120+00:00"
+  },
+  {
+    "pair": "BTC/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 48330.41016,
+    "time": "2026-12-22T23:24:29.688682+00:00"
+  },
+  {
+    "pair": "Nasdaq",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "index",
+    "price": 24742.15625,
+    "time": "2026-12-22T23:24:28.337198+00:00"
+  },
+  {
+    "pair": "Dow Jones",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Shooting star",
+    "asset": "index",
+    "price": 49769.92969,
+    "time": "2026-12-22T23:24:27.609586+00:00"
+  },
+  {
+    "pair": "S&P 500",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "index",
+    "price": 7315.87988,
+    "time": "2026-12-22T23:24:26.699611+00:00"
+  },
+  {
+    "pair": "GBP/JPY",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "forex",
+    "price": 206.811,
+    "time": "2026-12-22T23:24:25.934157+00:00"
+  },
+  {
     "pair": "DAX",
     "direction": "buy",
     "strategy": "regression",
@@ -325,95 +417,5 @@
     "asset": "crypto",
     "price": 0.7934,
     "time": "2026-12-19T22:39:41.768289+00:00"
-  },
-  {
-    "pair": "BNB/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 453.85001,
-    "time": "2026-12-19T22:39:41.128691+00:00"
-  },
-  {
-    "pair": "SOL/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 60.13,
-    "time": "2026-12-19T22:39:40.482636+00:00"
-  },
-  {
-    "pair": "BTC/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 47074.83984,
-    "time": "2026-12-19T22:39:39.594629+00:00"
-  },
-  {
-    "pair": "XRP/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 0.7917,
-    "time": "2026-12-19T19:30:44.506709+00:00"
-  },
-  {
-    "pair": "BNB/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 453.01001,
-    "time": "2026-12-19T19:30:43.878775+00:00"
-  },
-  {
-    "pair": "SOL/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 59.93,
-    "time": "2026-12-19T19:30:43.019897+00:00"
-  },
-  {
-    "pair": "ETH/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 1548.80005,
-    "time": "2026-12-19T19:30:42.344775+00:00"
-  },
-  {
-    "pair": "BTC/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 47013.57031,
-    "time": "2026-12-19T19:30:41.597971+00:00"
-  },
-  {
-    "pair": "BNB/USD",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Shooting star",
-    "asset": "crypto",
-    "price": 455.73001,
-    "time": "2026-12-19T15:58:17.719268+00:00"
-  },
-  {
-    "pair": "ETH/USD",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Shooting star",
-    "asset": "crypto",
-    "price": 1561.14001,
-    "time": "2026-12-19T15:58:16.848604+00:00"
-  },
-  {
-    "pair": "ETH/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 1561.14001,
-    "time": "2026-12-19T15:58:16.353416+00:00"
   }
 ]
