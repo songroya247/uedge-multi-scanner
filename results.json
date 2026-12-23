@@ -1,5 +1,49 @@
 [
   {
+    "pair": "EUR/JPY",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Shooting star",
+    "asset": "forex",
+    "price": 172.817,
+    "time": "2026-12-23T10:39:16.493603+00:00"
+  },
+  {
+    "pair": "EUR/GBP",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 0.83721,
+    "time": "2026-12-23T10:39:15.805238+00:00"
+  },
+  {
+    "pair": "USD/CHF",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Hammer",
+    "asset": "forex",
+    "price": 0.86607,
+    "time": "2026-12-23T10:39:14.201802+00:00"
+  },
+  {
+    "pair": "USD/JPY",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Bearish engulfing",
+    "asset": "forex",
+    "price": 161.756,
+    "time": "2026-12-23T10:39:13.448495+00:00"
+  },
+  {
+    "pair": "EUR/USD",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Shooting star",
+    "asset": "forex",
+    "price": 1.06872,
+    "time": "2026-12-23T10:39:12.410990+00:00"
+  },
+  {
     "pair": "NZD/USD",
     "direction": "buy",
     "strategy": "regression",
@@ -375,46 +419,5 @@
     "asset": "crypto",
     "price": 1542.87,
     "time": "2026-12-20T07:23:29.825616+00:00"
-  },
-  {
-    "pair": "BTC/USD",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Bearish engulfing",
-    "asset": "crypto",
-    "price": 46425.17188,
-    "time": "2026-12-20T07:23:29.353542+00:00"
-  },
-  {
-    "pair": "BTC/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 46425.17188,
-    "time": "2026-12-20T07:23:28.970553+00:00"
-  },
-  {
-    "pair": "XRP/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 0.789,
-    "time": "2026-12-20T01:33:27.600480+00:00"
-  },
-  {
-    "pair": "BNB/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 452.45001,
-    "time": "2026-12-20T01:33:27.149739+00:00"
-  },
-  {
-    "pair": "SOL/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 60.04,
-    "time": "2026-12-20T01:33:26.697137+00:00"
   }
 ]
