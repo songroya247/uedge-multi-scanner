@@ -1,5 +1,45 @@
 [
   {
+    "pair": "XRP/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 0.8092,
+    "time": "2026-12-25T16:07:12.100142+00:00"
+  },
+  {
+    "pair": "BNB/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 464.64999,
+    "time": "2026-12-25T16:07:11.496009+00:00"
+  },
+  {
+    "pair": "SOL/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 60.86,
+    "time": "2026-12-25T16:07:10.832266+00:00"
+  },
+  {
+    "pair": "BTC/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 49349.16016,
+    "time": "2026-12-25T16:07:10.087580+00:00"
+  },
+  {
+    "pair": "EUR/GBP",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 0.83606,
+    "time": "2026-12-25T16:07:08.460283+00:00"
+  },
+  {
     "pair": "S&P 500",
     "direction": "buy",
     "strategy": "candlestick",
@@ -379,50 +419,5 @@
     "asset": "crypto",
     "price": 0.7742,
     "time": "2026-12-23T22:25:31.171026+00:00"
-  },
-  {
-    "pair": "SOL/USD",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Bullish engulfing",
-    "asset": "crypto",
-    "price": 59.19,
-    "time": "2026-12-23T22:25:30.545522+00:00"
-  },
-  {
-    "pair": "ETH/USD",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Bullish engulfing",
-    "asset": "crypto",
-    "price": 1525.77002,
-    "time": "2026-12-23T22:25:30.043372+00:00"
-  },
-  {
-    "pair": "GBP/JPY",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Hammer",
-    "asset": "forex",
-    "price": 206.151,
-    "time": "2026-12-23T22:25:28.785178+00:00"
-  },
-  {
-    "pair": "EUR/JPY",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Hammer",
-    "asset": "forex",
-    "price": 172.57401,
-    "time": "2026-12-23T22:25:28.247446+00:00"
-  },
-  {
-    "pair": "AUD/USD",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Bearish engulfing",
-    "asset": "forex",
-    "price": 0.64994,
-    "time": "2026-12-23T22:25:27.340718+00:00"
   }
 ]
