@@ -2,6 +2,24 @@
   {
     "pair": "XRP/USD",
     "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Hammer",
+    "asset": "crypto",
+    "price": 0.8132,
+    "time": "2026-12-25T21:25:10.714445+00:00"
+  },
+  {
+    "pair": "USD/CAD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Hammer",
+    "asset": "forex",
+    "price": 1.4341,
+    "time": "2026-12-25T21:25:08.427338+00:00"
+  },
+  {
+    "pair": "XRP/USD",
+    "direction": "buy",
     "strategy": "regression",
     "asset": "crypto",
     "price": 0.8092,
@@ -402,22 +420,5 @@
     "asset": "forex",
     "price": 1.06895,
     "time": "2026-12-24T02:50:16.102447+00:00"
-  },
-  {
-    "pair": "EUR/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 1.06895,
-    "time": "2026-12-24T02:50:15.744788+00:00"
-  },
-  {
-    "pair": "XRP/USD",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Bullish engulfing",
-    "asset": "crypto",
-    "price": 0.7742,
-    "time": "2026-12-23T22:25:31.171026+00:00"
   }
 ]
