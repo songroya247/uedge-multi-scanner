@@ -1,5 +1,13 @@
 [
   {
+    "pair": "EUR/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 1.07043,
+    "time": "2026-12-26T01:26:53.305882+00:00"
+  },
+  {
     "pair": "XRP/USD",
     "direction": "buy",
     "strategy": "candlestick",
@@ -411,14 +419,5 @@
     "asset": "forex",
     "price": 1.27709,
     "time": "2026-12-24T02:50:16.578631+00:00"
-  },
-  {
-    "pair": "EUR/USD",
-    "direction": "sell",
-    "strategy": "candlestick",
-    "pattern": "Shooting star",
-    "asset": "forex",
-    "price": 1.06895,
-    "time": "2026-12-24T02:50:16.102447+00:00"
   }
 ]
