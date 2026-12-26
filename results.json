@@ -1,5 +1,14 @@
 [
   {
+    "pair": "XRP/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 0.803,
+    "time": "2026-12-26T07:34:08.780093+00:00"
+  },
+  {
     "pair": "EUR/USD",
     "direction": "buy",
     "strategy": "regression",
@@ -411,13 +420,5 @@
     "asset": "forex",
     "price": 0.86417,
     "time": "2026-12-24T02:50:17.143329+00:00"
-  },
-  {
-    "pair": "GBP/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 1.27709,
-    "time": "2026-12-24T02:50:16.578631+00:00"
   }
 ]
