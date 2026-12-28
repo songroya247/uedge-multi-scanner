@@ -1,5 +1,22 @@
 [
   {
+    "pair": "EUR/JPY",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "forex",
+    "price": 173.53,
+    "time": "2026-12-28T17:59:37.105200+00:00"
+  },
+  {
+    "pair": "USD/CAD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 1.43701,
+    "time": "2026-12-28T17:59:36.170012+00:00"
+  },
+  {
     "pair": "XRP/USD",
     "direction": "buy",
     "strategy": "regression",
@@ -400,23 +417,5 @@
     "asset": "crypto",
     "price": 458.98001,
     "time": "2026-12-24T21:45:42.684246+00:00"
-  },
-  {
-    "pair": "Dow Jones",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Hammer",
-    "asset": "index",
-    "price": 50536.17969,
-    "time": "2026-12-24T21:45:40.235503+00:00"
-  },
-  {
-    "pair": "S&P 500",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Hammer",
-    "asset": "index",
-    "price": 7432.8999,
-    "time": "2026-12-24T21:45:39.482870+00:00"
   }
 ]
