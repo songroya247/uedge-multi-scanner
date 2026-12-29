@@ -1,5 +1,21 @@
 [
   {
+    "pair": "GBP/JPY",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 207.043,
+    "time": "2026-12-29T22:33:16.488886+00:00"
+  },
+  {
+    "pair": "EUR/JPY",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 172.85699,
+    "time": "2026-12-29T22:33:15.847406+00:00"
+  },
+  {
     "pair": "BNB/USD",
     "direction": "buy",
     "strategy": "candlestick",
@@ -397,21 +413,5 @@
     "asset": "crypto",
     "price": 0.7888,
     "time": "2026-12-28T00:26:42.038808+00:00"
-  },
-  {
-    "pair": "XRP/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 0.7888,
-    "time": "2026-12-28T00:26:41.510054+00:00"
-  },
-  {
-    "pair": "BNB/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 464.82999,
-    "time": "2026-12-28T00:26:40.887255+00:00"
   }
 ]
