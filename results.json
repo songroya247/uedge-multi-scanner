@@ -1,6 +1,92 @@
 [
   {
     "pair": "XRP/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Hammer",
+    "asset": "crypto",
+    "price": 0.744,
+    "time": "2026-12-30T18:36:54.395462+00:00"
+  },
+  {
+    "pair": "SOL/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Hammer",
+    "asset": "crypto",
+    "price": 58.84,
+    "time": "2026-12-30T18:36:53.500389+00:00"
+  },
+  {
+    "pair": "SOL/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 58.84,
+    "time": "2026-12-30T18:36:53.109126+00:00"
+  },
+  {
+    "pair": "BTC/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Hammer",
+    "asset": "crypto",
+    "price": 48385.01172,
+    "time": "2026-12-30T18:36:52.404367+00:00"
+  },
+  {
+    "pair": "Nasdaq",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "index",
+    "price": 24691.79883,
+    "time": "2026-12-30T18:36:51.546291+00:00"
+  },
+  {
+    "pair": "Dow Jones",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "index",
+    "price": 50035.48047,
+    "time": "2026-12-30T18:36:50.982579+00:00"
+  },
+  {
+    "pair": "S&P 500",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "index",
+    "price": 7331.02979,
+    "time": "2026-12-30T18:36:50.516512+00:00"
+  },
+  {
+    "pair": "GBP/JPY",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Bearish engulfing",
+    "asset": "forex",
+    "price": 206.298,
+    "time": "2026-12-30T18:36:50.022703+00:00"
+  },
+  {
+    "pair": "EUR/JPY",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Bearish engulfing",
+    "asset": "forex",
+    "price": 172.116,
+    "time": "2026-12-30T18:36:49.437359+00:00"
+  },
+  {
+    "pair": "USD/CHF",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "forex",
+    "price": 0.86884,
+    "time": "2026-12-30T18:36:48.082737+00:00"
+  },
+  {
+    "pair": "XRP/USD",
     "direction": "sell",
     "strategy": "regression",
     "asset": "crypto",
@@ -330,86 +416,5 @@
     "asset": "forex",
     "price": 0.53856,
     "time": "2026-12-29T01:33:59.501067+00:00"
-  },
-  {
-    "pair": "USD/CAD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 1.43483,
-    "time": "2026-12-29T01:33:58.883774+00:00"
-  },
-  {
-    "pair": "AUD/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 0.65253,
-    "time": "2026-12-29T01:33:58.258293+00:00"
-  },
-  {
-    "pair": "GBP/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 1.27854,
-    "time": "2026-12-29T01:33:57.316044+00:00"
-  },
-  {
-    "pair": "EUR/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 1.06792,
-    "time": "2026-12-29T01:33:56.612931+00:00"
-  },
-  {
-    "pair": "EUR/JPY",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Bullish engulfing",
-    "asset": "forex",
-    "price": 173.53,
-    "time": "2026-12-28T17:59:37.105200+00:00"
-  },
-  {
-    "pair": "USD/CAD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 1.43701,
-    "time": "2026-12-28T17:59:36.170012+00:00"
-  },
-  {
-    "pair": "XRP/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 0.7739,
-    "time": "2026-12-28T07:09:13.754861+00:00"
-  },
-  {
-    "pair": "BNB/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 456.84,
-    "time": "2026-12-28T07:09:13.106754+00:00"
-  },
-  {
-    "pair": "SOL/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 58.73,
-    "time": "2026-12-28T07:09:12.465755+00:00"
-  },
-  {
-    "pair": "ETH/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 1542.79004,
-    "time": "2026-12-28T07:09:11.619107+00:00"
   }
 ]
