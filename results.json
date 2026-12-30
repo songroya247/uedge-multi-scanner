@@ -1,5 +1,45 @@
 [
   {
+    "pair": "XRP/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 0.7581,
+    "time": "2026-12-30T11:00:31.913810+00:00"
+  },
+  {
+    "pair": "BNB/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 461.45999,
+    "time": "2026-12-30T11:00:31.308372+00:00"
+  },
+  {
+    "pair": "SOL/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 60.51,
+    "time": "2026-12-30T11:00:30.620819+00:00"
+  },
+  {
+    "pair": "ETH/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 1581.58997,
+    "time": "2026-12-30T11:00:29.944676+00:00"
+  },
+  {
+    "pair": "BTC/USD",
+    "direction": "sell",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 48865.21094,
+    "time": "2026-12-30T11:00:29.071098+00:00"
+  },
+  {
     "pair": "GBP/JPY",
     "direction": "buy",
     "strategy": "regression",
@@ -371,47 +411,5 @@
     "asset": "crypto",
     "price": 1542.79004,
     "time": "2026-12-28T07:09:11.619107+00:00"
-  },
-  {
-    "pair": "BTC/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 48250.73047,
-    "time": "2026-12-28T07:09:10.970181+00:00"
-  },
-  {
-    "pair": "EUR/JPY",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 173.70799,
-    "time": "2026-12-28T07:09:09.440789+00:00"
-  },
-  {
-    "pair": "AUD/USD",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Bullish engulfing",
-    "asset": "forex",
-    "price": 0.64965,
-    "time": "2026-12-28T07:09:08.437474+00:00"
-  },
-  {
-    "pair": "USD/JPY",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "forex",
-    "price": 162.487,
-    "time": "2026-12-28T07:09:07.644648+00:00"
-  },
-  {
-    "pair": "XRP/USD",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Hammer",
-    "asset": "crypto",
-    "price": 0.7888,
-    "time": "2026-12-28T00:26:42.038808+00:00"
   }
 ]
