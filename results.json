@@ -1,5 +1,31 @@
 [
   {
+    "pair": "BNB/USD",
+    "direction": "sell",
+    "strategy": "candlestick",
+    "pattern": "Shooting star",
+    "asset": "crypto",
+    "price": 462.45001,
+    "time": "2027-01-01T09:23:41.629145+00:00"
+  },
+  {
+    "pair": "BTC/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 49413.26172,
+    "time": "2027-01-01T09:23:40.495535+00:00"
+  },
+  {
+    "pair": "USD/JPY",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "forex",
+    "price": 162.55,
+    "time": "2027-01-01T09:23:36.547597+00:00"
+  },
+  {
     "pair": "EUR/JPY",
     "direction": "buy",
     "strategy": "regression",
@@ -395,30 +421,5 @@
     "asset": "forex",
     "price": 172.116,
     "time": "2026-12-30T18:36:49.437359+00:00"
-  },
-  {
-    "pair": "USD/CHF",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Bullish engulfing",
-    "asset": "forex",
-    "price": 0.86884,
-    "time": "2026-12-30T18:36:48.082737+00:00"
-  },
-  {
-    "pair": "XRP/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 0.7581,
-    "time": "2026-12-30T11:00:31.913810+00:00"
-  },
-  {
-    "pair": "BNB/USD",
-    "direction": "sell",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 461.45999,
-    "time": "2026-12-30T11:00:31.308372+00:00"
   }
 ]
