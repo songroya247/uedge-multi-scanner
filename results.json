@@ -1,5 +1,21 @@
 [
   {
+    "pair": "BNB/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 450.29001,
+    "time": "2027-01-01T23:00:22.777550+00:00"
+  },
+  {
+    "pair": "ETH/USD",
+    "direction": "buy",
+    "strategy": "regression",
+    "asset": "crypto",
+    "price": 1562.19995,
+    "time": "2027-01-01T23:00:21.958860+00:00"
+  },
+  {
     "pair": "XRP/USD",
     "direction": "sell",
     "strategy": "regression",
@@ -403,21 +419,5 @@
     "asset": "index",
     "price": 24691.79883,
     "time": "2026-12-30T18:36:51.546291+00:00"
-  },
-  {
-    "pair": "Dow Jones",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "index",
-    "price": 50035.48047,
-    "time": "2026-12-30T18:36:50.982579+00:00"
-  },
-  {
-    "pair": "S&P 500",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "index",
-    "price": 7331.02979,
-    "time": "2026-12-30T18:36:50.516512+00:00"
   }
 ]
