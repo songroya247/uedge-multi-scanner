@@ -1,5 +1,23 @@
 [
   {
+    "pair": "ETH/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 1496.0,
+    "time": "2027-01-02T17:16:01.561697+00:00"
+  },
+  {
+    "pair": "BTC/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 46899.17969,
+    "time": "2027-01-02T17:16:00.853578+00:00"
+  },
+  {
     "pair": "SOL/USD",
     "direction": "buy",
     "strategy": "candlestick",
@@ -403,23 +421,5 @@
     "asset": "forex",
     "price": 162.423,
     "time": "2026-12-31T00:13:47.918855+00:00"
-  },
-  {
-    "pair": "XRP/USD",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Hammer",
-    "asset": "crypto",
-    "price": 0.744,
-    "time": "2026-12-30T18:36:54.395462+00:00"
-  },
-  {
-    "pair": "SOL/USD",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Hammer",
-    "asset": "crypto",
-    "price": 58.84,
-    "time": "2026-12-30T18:36:53.500389+00:00"
   }
 ]
