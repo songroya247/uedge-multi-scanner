@@ -1,5 +1,32 @@
 [
   {
+    "pair": "SOL/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 57.58,
+    "time": "2027-01-02T10:58:45.112783+00:00"
+  },
+  {
+    "pair": "ETH/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 1524.59998,
+    "time": "2027-01-02T10:58:44.412060+00:00"
+  },
+  {
+    "pair": "BTC/USD",
+    "direction": "buy",
+    "strategy": "candlestick",
+    "pattern": "Bullish engulfing",
+    "asset": "crypto",
+    "price": 47133.89844,
+    "time": "2027-01-02T10:58:43.575629+00:00"
+  },
+  {
     "pair": "BNB/USD",
     "direction": "buy",
     "strategy": "regression",
@@ -394,30 +421,5 @@
     "asset": "crypto",
     "price": 58.84,
     "time": "2026-12-30T18:36:53.500389+00:00"
-  },
-  {
-    "pair": "SOL/USD",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "crypto",
-    "price": 58.84,
-    "time": "2026-12-30T18:36:53.109126+00:00"
-  },
-  {
-    "pair": "BTC/USD",
-    "direction": "buy",
-    "strategy": "candlestick",
-    "pattern": "Hammer",
-    "asset": "crypto",
-    "price": 48385.01172,
-    "time": "2026-12-30T18:36:52.404367+00:00"
-  },
-  {
-    "pair": "Nasdaq",
-    "direction": "buy",
-    "strategy": "regression",
-    "asset": "index",
-    "price": 24691.79883,
-    "time": "2026-12-30T18:36:51.546291+00:00"
   }
 ]
